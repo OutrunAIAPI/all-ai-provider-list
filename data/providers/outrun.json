@@ -1,0 +1,12 @@
+{
+  "name": "Outrun AI",
+  "slug": "outrun",
+  "aliases": ["outrun.to"],
+  "category": "Gateway",
+  "website": "https://outrun.to",
+  "api_base_url": "https://api.outrun.to/v1",
+  "popular_models": ["gpt-6-astra", "claude-sonnet-5", "gemini-3.8-flash"],
+  "env_variable": "OUTRUN_API_KEY",
+  "openai_compatible": true,
+  "notes": "Prepaid OpenAI-compatible AI API for 117 text, image, video, and speech models, pay as you go with no monthly subscription. Docs: https://outrun.to/docs/ ; pricing: https://outrun.to/pricing ."
+}
